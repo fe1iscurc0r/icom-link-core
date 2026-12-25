@@ -2,14 +2,14 @@
 rigplane (icom-lan) 验证脚本 — 连接 IC-705 并跑基础命令。
 
 用法：
-    python verify_rigplane.py --host 192.168.0.31 --user user1 --pass YOURPASS
-    python verify_rigplane.py --host 192.168.0.31 --user user1 --pass YOURPASS --ptt   # 含 PTT 测试
+    python verify_rigplane.py --host 192.168.1.100 --user user1 --pass YOURPASS
+    python verify_rigplane.py --host 192.168.1.100 --user user1 --pass YOURPASS --ptt   # 含 PTT 测试
 
 环境前提（IC-705 上必须先做）：
   1. Menu → Set → Connectors → WLAN → Server Function: ON
   2. Menu → Set → Connectors → WLAN → User1 ID + Password (建议 >= 8 字符)
   3. Menu → Set → Connectors → WLAN → Network: 连到本机所在 WLAN
-  4. 电脑 ping 通 192.168.0.31
+  4. 电脑 ping 通 192.168.1.100
 
 本脚本只做：
   - 连接握手
@@ -182,7 +182,7 @@ async def test_rigplane(
 # ---------------------------------------------------------------------------
 def main() -> int:
     p = argparse.ArgumentParser(description="rigplane IC-705 连接验证脚本")
-    p.add_argument("--host", default="192.168.0.31", help="IC-705 IP（默认 192.168.0.31）")
+    p.add_argument("--host", default="192.168.1.100", help="IC-705 IP（默认 192.168.1.100）")
     p.add_argument("--user", default="user1", help="User ID (默认 user1，需在 IC-705 上预先设置)")
     p.add_argument("--pass", dest="password", default="", help="Password (需在 IC-705 上预先设置)")
     p.add_argument("--ptt", action="store_true", help="包含 PTT 测试（默认跳过）")

@@ -5,7 +5,7 @@
 
 用法:
     RSBA1_DEBUG_READER=1 python scripts\\probe_civ_dump.py \\
-        --host 192.168.0.31 --bind-ip 192.168.0.23 --secs 4
+        --host 192.168.1.100 --bind-ip 192.168.1.101 --secs 4
 """
 from __future__ import annotations
 
@@ -26,9 +26,9 @@ from rsba1.serial.serial_client import (  # noqa: E402
 
 def main() -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("--host", default="192.168.0.31")
+    p.add_argument("--host", default="192.168.1.100")
     p.add_argument("--port-serial", type=int, default=DEFAULT_SERIAL_PORT)
-    p.add_argument("--bind-ip", default="192.168.0.23")
+    p.add_argument("--bind-ip", default="192.168.1.101")
     p.add_argument("--bind-port", type=int, default=None)
     p.add_argument("--secs", type=float, default=4.0)
     args = p.parse_args()

@@ -17,7 +17,7 @@ Icom's RS-BA1 software runs on Windows only and is closed-source. This project r
 ```bash
 pip install "rsba1-core[mcp]"   # MCP server needs fastmcp; plain CLI: pip install rsba1-core
 
-export RADIO_HOST=192.168.0.31
+export RADIO_HOST=192.168.1.100
 export RADIO_USER=radio_user
 export RADIO_PASSWORD=your_password
 
@@ -45,7 +45,17 @@ imports or test collection on Linux/macOS. Serial support needs `pyserial`
 python -m rsba1.mcp   # starts MCP server on stdio
 ```
 
-Available tools: `read_freq`, `read_mode`, `read_smeter`, `set_freq`, `ptt`, `get_status`
+Available tools (32):
+
+- Status: `read_freq`, `read_mode`, `read_smeter`, `get_status`
+- Frequency/mode: `set_freq`, `set_mode`
+- RX functions: `set_pamp`, `set_agc`, `set_nb`, `set_nr`, `set_vox`, `set_moni`, `set_att`, `set_notch`
+- Tone: `set_tone_mode`, `set_tone_freq`
+- TX/duplex: `ptt`, `set_duplex`, `set_split`, `set_tuner`, `tune_now`, `set_xfc`
+- Tuning: `set_rit`, `set_rit_freq`, `set_dtx`
+- Scan/voice: `scan_start`, `scan_stop`, `speech`
+- Filter/power: `set_if_filter`, `set_max_tx_power`
+- Session: `restore_freq`, `shutdown`
 
 ## Architecture
 

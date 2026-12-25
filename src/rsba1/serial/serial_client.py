@@ -97,7 +97,7 @@ class SerialClient:
                   真实客户端源端口 = 50002, 见 serial_channel.md §5.4)。
                   为 None 时用系统随机临时端口。
         bind_ip:  绑定源 IP (仅 bind_port 非 None 时生效)。默认 127.0.0.1;
-                  需经 LAN IP 访问时填本机局域网地址 (如 192.168.0.23)。
+                  需经 LAN IP 访问时填本机局域网地址 (如 192.168.1.101)。
     """
 
     def __init__(

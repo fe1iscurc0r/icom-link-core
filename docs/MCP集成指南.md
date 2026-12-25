@@ -16,7 +16,7 @@
 ### 方式一：直接命令行调用（无需配置客户端）
 
 ```bash
-export RADIO_HOST=192.168.0.31
+export RADIO_HOST=192.168.1.100
 export RADIO_USER=radio_user
 export RADIO_PASSWORD=你的密码
 

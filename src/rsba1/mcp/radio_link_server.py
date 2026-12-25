@@ -64,13 +64,13 @@ def create_radio_link_server(
         RADIO_BIND_IP  — Local bind IP (optional)
 
     Example (environment variables):
-        export RADIO_HOST=192.168.0.31
+        export RADIO_HOST=192.168.1.100
         export RADIO_USER=radio_user
         export RADIO_PASSWORD=change_me
         python -m rsba1.mcp
 
     Example (CLI args):
-        python -m rsba1.mcp --host 192.168.0.31 --user radio_user --pwd change_me
+        python -m rsba1.mcp --host 192.168.1.100 --user radio_user --pwd change_me
 
     Physical prerequisites:
         - IC-705 powered on, RS-BA1 Server Function enabled (MENU → SET → WLAN)
@@ -88,13 +88,13 @@ def create_radio_link_server(
     if not _host:
         raise ValueError(
             "Radio host not set. Pass --host or set RADIO_HOST env var.\n"
-            "  python -m rsba1.mcp --host 192.168.0.31\n"
-            "  export RADIO_HOST=192.168.0.31"
+            "  python -m rsba1.mcp --host 192.168.1.100\n"
+            "  export RADIO_HOST=192.168.1.100"
         )
     if not _user or not _pwd:
         raise ValueError(
             "Radio credentials not set. Pass --user/--pwd or set RADIO_USER/RADIO_PASSWORD.\n"
-            "  python -m rsba1.mcp --host 192.168.0.31 --user radio_user --pwd secret\n"
+            "  python -m rsba1.mcp --host 192.168.1.100 --user radio_user --pwd secret\n"
             "  export RADIO_USER=radio_user; export RADIO_PASSWORD=secret"
         )
 

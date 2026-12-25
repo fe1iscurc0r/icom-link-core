@@ -19,7 +19,7 @@ Icom 的 RS-BA1 远程控制软件**只能在 Windows 上运行且闭源**。本
 ```bash
 pip install "rsba1-core[mcp]"   # MCP server 需要 fastmcp；纯 CLI 用 pip install rsba1-core
 
-export RADIO_HOST=192.168.0.31      # IC-705 的 IP（开远程服务器后）
+export RADIO_HOST=192.168.1.100      # IC-705 的 IP（开远程服务器后）
 export RADIO_USER=radio_user        # 电台里设置的远程 ID 用户名
 export RADIO_PASSWORD=your_password
 
@@ -43,7 +43,17 @@ python -m rsba1.mcp set-freq 7074000  # 设频率（7.074 MHz，40m 段）
 python -m rsba1.mcp   # 在 stdio 上启动 MCP server
 ```
 
-可用工具：`read_freq`、`read_mode`、`read_smeter`、`set_freq`、`ptt`、`get_status`
+可用工具（32 个）：
+
+- 状态：`read_freq`、`read_mode`、`read_smeter`、`get_status`
+- 频率/模式：`set_freq`、`set_mode`
+- 接收功能：`set_pamp`、`set_agc`、`set_nb`、`set_nr`、`set_vox`、`set_moni`、`set_att`、`set_notch`
+- 亚音：`set_tone_mode`、`set_tone_freq`
+- 发射/双工：`ptt`、`set_duplex`、`set_split`、`set_tuner`、`tune_now`、`set_xfc`
+- 调谐偏移：`set_rit`、`set_rit_freq`、`set_dtx`
+- 扫描/语音：`scan_start`、`scan_stop`、`speech`
+- 滤波/功率：`set_if_filter`、`set_max_tx_power`
+- 会话：`restore_freq`、`shutdown`
 
 这意味着你可以让 AI 助手（Claude / 其他 MCP 客户端）直接读电台状态、切换频率、控制 PTT——语音指令 → 频率切换的全链路。
 

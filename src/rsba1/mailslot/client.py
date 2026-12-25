@@ -75,7 +75,7 @@ __all__ = [
 ]
 
 # ============================================================
-# 默认 Mailslot 名 (占位, 待沈遥动态确认)
+# 默认 Mailslot 名 (占位, 待真机待动态确认)
 # ============================================================
 # 任务规格默认值: \\.\mailslot\civsend (可配置)
 # 现有静态反汇编 (UtyCtrl_deep_analysis.md 5.4) 推断实际值为:
@@ -85,7 +85,7 @@ __all__ = [
 #     - \\.\mailslot\civsend            -> 不存在 (WinError 2)
 #     - \\.\mailslot\RemoteUtyCtrlCmd  -> 存在且接受 WriteFile (4 字节探活包成功)
 #     - 其它候选 (RemoteCivCtrlCmd / RemoteHidCtrlCmd / RemoteUtyCtrlRes) -> 不存在
-# 沈遥逆向确认 (command_protocol.md §1): 核心函数 0x100010C7 + ExecCmd 0x1000174E 均引用此字符串
+# 真机逆向确认 (command_protocol.md §1): 核心函数 0x100010C7 + ExecCmd 0x1000174E 均引用此字符串
 DEFAULT_MAILSLOT_NAME = r"\\.\mailslot\RemoteUtyCtrlCmd"
 
 # ============================================================

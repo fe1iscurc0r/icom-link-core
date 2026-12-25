@@ -52,7 +52,7 @@ from rsba1.mailslot.client import (       # noqa: E402
 # ============================================================
 # 候选 Mailslot 名清单 (按可能性排序)
 # ============================================================
-# 1. 任务规格占位值 (待沈遥动态确认)
+# 1. 任务规格占位值 (待真机待动态确认)
 # 2. 现有静态反汇编推断值 (UtyCtrl_deep_analysis.md 5.4):
 #    - RemoteUtyCtrlCmd : UtyCtrl -> RemoteUtility 命令通道 (本客户端要写的目标)
 #    - RemoteCivCtrlCmd : CivCtrl -> RemoteUtility (CI-V 控制)

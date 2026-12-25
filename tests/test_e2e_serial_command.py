@@ -10,7 +10,7 @@
 
 运行方式:
     python tests\\test_e2e_serial_command.py            # 回环 E2E (真机项跳过)
-    $env:RSBA1_E2E_HOST="192.168.0.23"; python tests\\test_e2e_serial_command.py
+    $env:RSBA1_E2E_HOST="192.168.1.101"; python tests\\test_e2e_serial_command.py
 
 依赖:
     - 仅 Python 标准库 (unittest + socket)

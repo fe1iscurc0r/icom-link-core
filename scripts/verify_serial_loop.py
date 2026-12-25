@@ -21,7 +21,7 @@
     # 本机 RemoteUty (默认绑源端口 50002, 匹配真机会话识别)
     python scripts\\verify_serial_loop.py --host 127.0.0.1
     # 局域网 RemoteUty (绑本机 LAN IP 源端口)
-    python scripts\\verify_serial_loop.py --host 192.168.0.23 --bind-ip 192.168.0.23
+    python scripts\\verify_serial_loop.py --host 192.168.1.101 --bind-ip 192.168.1.101
 
 返回:
     打印各会话标识组合下的 read_freq 响应与解析频率。

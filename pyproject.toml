@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "Pure Python RS-BA1 protocol stack for Icom transceivers (IC-705, IC-9700)"
 readme = "README.md"
 license = {text = "MIT"}
-authors = [{name = "Shen Yao"}]
+authors = [{name = "BG5GXO"}]
 requires-python = ">=3.11"
 classifiers = [
     "Development Status :: 4 - Beta",
