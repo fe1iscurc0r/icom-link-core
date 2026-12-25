@@ -7,7 +7,7 @@
 | 项目 | 要求 |
 |------|------|
 | Python | 3.11+ |
-| rsba1-core | 已安装 (`pip install rsba1-core`) |
+| icom-link-core | 已安装 (`pip install icom-link-core`) |
 | MCP 客户端 | 陆墨或其他 MCP 兼容客户端 |
 | IC-705 | 已开启 RS-BA1 服务器，已连接 |
 

@@ -1,4 +1,4 @@
-# rsba1-core
+# icom-link-core
 
 **Icom RS-BA1 V2 纯 Python 协议栈** — 通过网络控制 IC-705、IC-9700 等支持 CI-V 的电台。不依赖任何 Icom 原生程序。
 
@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://python.org)
-[![CI](https://github.com/fe1iscurc0r/rsba1-core/actions/workflows/ci.yml/badge.svg)](https://github.com/fe1iscurc0r/rsba1-core/actions)
+[![CI](https://github.com/fe1iscurc0r/icom-link-core/actions/workflows/ci.yml/badge.svg)](https://github.com/fe1iscurc0r/icom-link-core/actions)
 
 ---
 
@@ -35,14 +35,14 @@ Icom's RS-BA1 software runs on Windows only and is closed-source. This project r
 ### 安装 / Install
 
 ```bash
-pip install rsba1-core
+pip install icom-link-core
 ```
 
 从源码安装 / From source:
 
 ```bash
-git clone https://github.com/fe1iscurc0r/rsba1-core.git
-cd rsba1-core
+git clone https://github.com/fe1iscurc0r/icom-link-core.git
+cd icom-link-core
 pip install -e ".[all]"
 ```
 
@@ -91,7 +91,7 @@ python scripts/e2e_civ_loop.py \
 └────────────────────┬─────────────────────────────────┘
                      │ stdio / 网络
 ┌────────────────────▼────────────────────────────────┐
-│  rsba1-core（纯 Python，无原生依赖）                │
+│  icom-link-core（纯 Python，无原生依赖）                │
 │                                                       │
 │  radio_link.py — UDP 会话管理器                       │
 │    ├── Command 信道 (UDP 50001): 登录 / 认证        │
@@ -141,7 +141,7 @@ python scripts/e2e_civ_loop.py \
 ## 项目结构 / Repository Structure
 
 ```
-rsba1-core/
+icom-link-core/
 ├── src/rsba1/
 │   ├── radio_link.py           # 高层会话管理器（推荐使用）
 │   ├── ctypes_wrappers/       # DLL 调用包装（仅参考）

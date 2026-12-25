@@ -1,5 +1,5 @@
 [project]
-name = "rsba1-core"
+name = "icom-link-core"
 version = "1.0.0"
 description = "Pure Python RS-BA1 protocol stack for Icom transceivers (IC-705, IC-9700)"
 readme = "README.md"
@@ -40,10 +40,10 @@ all = [
 rsba1 = "rsba1.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/fe1iscurc0r/rsba1-core"
-Documentation = "https://github.com/fe1iscurc0r/rsba1-core#readme"
-Repository = "https://github.com/fe1iscurc0r/rsba1-core"
-Issues = "https://github.com/fe1iscurc0r/rsba1-core/issues"
+Homepage = "https://github.com/fe1iscurc0r/icom-link-core"
+Documentation = "https://github.com/fe1iscurc0r/icom-link-core#readme"
+Repository = "https://github.com/fe1iscurc0r/icom-link-core"
+Issues = "https://github.com/fe1iscurc0r/icom-link-core/issues"
 
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]

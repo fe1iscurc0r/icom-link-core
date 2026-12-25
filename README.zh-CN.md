@@ -1,10 +1,12 @@
-# rsba1-core（中文版）
+# icom-link-core（中文版）
+
+> 2026-12-25 由 `rsba1-core` 更名而来。Python 包 import 名仍为 `rsba1`。
 
 **Icom RS-BA1 V2 协议栈的纯 Python 实现** —— 通过网络控制 IC-705、IC-9700 及任何 CI-V 电台。无需任何 Icom 官方二进制文件。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://python.org)
-[![CI](https://github.com/fe1iscurc0r/rsba1-core/actions/workflows/ci.yml/badge.svg)](https://github.com/fe1iscurc0r/rsba1-core/actions)
+[![CI](https://github.com/fe1iscurc0r/icom-link-core/actions/workflows/ci.yml/badge.svg)](https://github.com/fe1iscurc0r/icom-link-core/actions)
 
 > English version: [README.md](README.md)
 
@@ -17,7 +19,7 @@ Icom 的 RS-BA1 远程控制软件**只能在 Windows 上运行且闭源**。本
 ## 快速开始
 
 ```bash
-pip install "rsba1-core[mcp]"   # MCP server 需要 fastmcp；纯 CLI 用 pip install rsba1-core
+pip install "icom-link-core[mcp]"   # MCP server 需要 fastmcp；纯 CLI 用 pip install icom-link-core
 
 export RADIO_HOST=192.168.1.100      # IC-705 的 IP（开远程服务器后）
 export RADIO_USER=radio_user        # 电台里设置的远程 ID 用户名
@@ -35,7 +37,7 @@ python -m rsba1.mcp set-freq 7074000  # 设频率（7.074 MHz，40m 段）
 | macOS   | ✅ 纯 Python UDP | ✅ `[serial]` | ❌ 仅 Windows |
 | Windows | ✅ 纯 Python UDP | ✅ `[serial]` | ✅ 遗留后端 |
 
-默认 `radio-link` 后端是**纯 Python UDP**——不需要 Icom 二进制、不需要 DLL、不需要 pywin32。Windows 专属后端（`--backend mailslot`、`CivCtrl.dll`）放在可选的 `[windows]` extras 里，并有平台守卫，保证在 Linux/macOS 上永远不会弄坏 import 或测试收集。串口支持需要 `pyserial`（`pip install "rsba1-core[serial]"`）。
+默认 `radio-link` 后端是**纯 Python UDP**——不需要 Icom 二进制、不需要 DLL、不需要 pywin32。Windows 专属后端（`--backend mailslot`、`CivCtrl.dll`）放在可选的 `[windows]` extras 里，并有平台守卫，保证在 Linux/macOS 上永远不会弄坏 import 或测试收集。串口支持需要 `pyserial`（`pip install "icom-link-core[serial]"`）。
 
 ## MCP Server（面向 AI Agent）
 
@@ -62,7 +64,7 @@ python -m rsba1.mcp   # 在 stdio 上启动 MCP server
 ```
 你的 AI Agent / CLI
         ↓
-rsba1-core（纯 Python）
+icom-link-core（纯 Python）
         ↓
 IC-705 内置 RS-BA1 服务器（UDP 50001 + 50002）
 ```

@@ -1,10 +1,12 @@
-# rsba1-core
+# icom-link-core
+
+> Renamed from `rsba1-core` (2026-12-25). The Python package import name remains `rsba1`.
 
 **Pure Python implementation of the Icom RS-BA1 V2 protocol stack** — control IC-705, IC-9700 and any CI-V transceiver over the network. No Icom binaries required.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://python.org)
-[![CI](https://github.com/fe1iscurc0r/rsba1-core/actions/workflows/ci.yml/badge.svg)](https://github.com/fe1iscurc0r/rsba1-core/actions)
+[![CI](https://github.com/fe1iscurc0r/icom-link-core/actions/workflows/ci.yml/badge.svg)](https://github.com/fe1iscurc0r/icom-link-core/actions)
 
 ## What is this?
 
@@ -15,7 +17,7 @@ Icom's RS-BA1 software runs on Windows only and is closed-source. This project r
 ## Quick Start
 
 ```bash
-pip install "rsba1-core[mcp]"   # MCP server needs fastmcp; plain CLI: pip install rsba1-core
+pip install "icom-link-core[mcp]"   # MCP server needs fastmcp; plain CLI: pip install icom-link-core
 
 export RADIO_HOST=192.168.1.100
 export RADIO_USER=radio_user
@@ -37,7 +39,7 @@ The default `radio-link` backend is **pure Python UDP** — no Icom binaries, no
 DLLs, no pywin32. The Windows-only backends (`--backend mailslot`, `CivCtrl.dll`)
 live behind optional `[windows]` extras and are guarded so they never break
 imports or test collection on Linux/macOS. Serial support needs `pyserial`
-(`pip install "rsba1-core[serial]"`).
+(`pip install "icom-link-core[serial]"`).
 
 ## MCP Server (for AI Agents)
 
@@ -62,7 +64,7 @@ Available tools (32):
 ```
 Your AI Agent / CLI
         ↓
-rsba1-core (pure Python)
+icom-link-core (pure Python)
         ↓
 IC-705 RS-BA1 server (UDP 50001 + 50002)
 ```
